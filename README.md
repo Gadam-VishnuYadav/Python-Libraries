@@ -1,117 +1,74 @@
-# Python Libraries — NumPy & Pandas
+# Python Libraries – NumPy & Pandas
 
-A practical collection of Python library notebooks covering **NumPy** and **Pandas**, with structured explanations, function references, syntax, parameters, and hands-on code examples.
+A collection of Jupyter notebooks covering **NumPy** and **Pandas**, with practical examples and explanations of essential functions and operations.
 
-This repository brings together essential concepts and operations from two widely used Python libraries. Each notebook is organized to make it easier to understand functionality, explore different approaches, and practice implementation through code.
+## NumPy
 
----
+Explore numerical computing and array operations using NumPy.
 
-## Notebook Overview
-
-### 1. NumPy — Numerical Computing
-
-A detailed exploration of NumPy, focusing on multidimensional arrays, numerical operations, array manipulation, and mathematical computations.
-
-**Notebook:** [Explore NumPy](NumPy/Numpy.ipynb)
-
-### 2. Pandas — Data Manipulation
-
-A structured exploration of Pandas, focusing on Series, DataFrames, data transformation, filtering, cleaning, and data operations.
-
-**Notebook:** [Explore Pandas](Pandas/Pandas.ipynb)
-
----
-
-## Learning Objectives
-
-The repository focuses on developing a practical understanding of:
-
-- Python library structures and functionality
-- Working with multidimensional data
-- Understanding functions, methods, and parameters
-- Performing data manipulation and transformations
-- Applying operations through practical code examples
-- Understanding how different functions work together
-
----
-
-## NumPy — Topics Covered
-
-NumPy provides tools for efficient numerical computing and array-based operations.
-
-**Array Fundamentals**
+**Topics Covered:**
 - Array creation and initialization
 - Array attributes and data types
-- Dimensions, shape, and size
 - Indexing and slicing
-
-**Array Manipulation**
-- Reshaping and resizing
-- Transposing arrays
-- Joining and splitting arrays
-- Copying and viewing arrays
+- Reshaping and array manipulation
 - Broadcasting and vectorization
-
-**Numerical Operations**
-- Arithmetic and mathematical functions
-- Statistical operations
+- Mathematical and statistical operations
 - Sorting and searching
-- Conditional selection and filtering
-- Random number generation
+- Conditional filtering
+- Handling missing values
 - Matrix operations and linear algebra
 
----
+## Pandas
 
-## Pandas — Topics Covered
+Learn data manipulation and analysis using Pandas Series and DataFrames.
 
-Pandas provides flexible data structures and operations for working with structured datasets.
-
-**Data Structures & Exploration**
+**Topics Covered:**
 - Series and DataFrame creation
-- Reading and writing files
 - Data inspection and exploration
-- Indexing and selection using `loc` and `iloc`
-
-**Data Manipulation**
+- Selection and indexing
 - Filtering and sorting
-- Adding, modifying, and removing columns
+- Adding, modifying, and removing data
 - Handling missing values and duplicates
-- Data type conversion
-- String manipulation
-
-**Data Operations**
 - GroupBy and aggregation
-- Merging and joining
-- Concatenation
+- Merging, joining, and concatenation
+- Data type conversion
+- String operations
 - Date and time operations
-- Exporting data to CSV, Excel, and JSON
 
----
+## Technologies
 
-## Practical Implementation Workflow
+| Technology | Purpose |
+|---|---|
+| Python | Programming language |
+| NumPy | Numerical computing |
+| Pandas | Data manipulation |
+| Jupyter Notebook | Interactive learning |
 
-The notebooks follow a structured learning approach:
+## Getting Started
 
-```text
-Library Fundamentals
-        |
-        v
-Understanding Functions & Methods
-        |
-        v
-Syntax & Parameter Exploration
-        |
-        v
-Code Examples
-        |
-        v
-Understanding Outputs
-        |
-        v
-Practical Implementation
+Clone the repository:
+
+```bash
+git clone https://github.com/Gadam-VishnuYadav/Python-Libraries.git
 ```
 
----
+Navigate to the project:
+
+```bash
+cd Python-Libraries
+```
+
+Install dependencies:
+
+```bash
+pip install -r requirements.txt
+```
+
+Launch Jupyter Notebook:
+
+```bash
+jupyter notebook
+```
 
 ## Repository Structure
 
@@ -125,66 +82,9 @@ Python-Libraries/
 │   └── Pandas.ipynb
 │
 ├── README.md
-├── requirements.txt
-└── .gitignore
+└── requirements.txt
 ```
 
----
+## Purpose
 
-## Technologies Used
-
-| Technology | Purpose |
-|---|---|
-| Python | Core programming language |
-| NumPy | Numerical computing and array operations |
-| Pandas | Data manipulation and structured data operations |
-| Jupyter Notebook | Interactive coding and documentation |
-
----
-
-## Getting Started
-
-**Prerequisites**
-- Python 3.x
-- pip
-- Jupyter Notebook
-
-**1. Clone the repository**
-
-```bash
-git clone https://github.com/Gadam-VishnuYadav/Python-Libraries.git
-```
-
-**2. Navigate to the project directory**
-
-```bash
-cd Python-Libraries
-```
-
-**3. Install dependencies**
-
-```bash
-pip install -r requirements.txt
-```
-
-**4. Launch Jupyter Notebook**
-
-```bash
-jupyter notebook
-```
-
-Open the NumPy or Pandas notebook and explore the examples.
-
----
-
-## Project Purpose
-
-This repository serves as a continuously growing technical reference for Python libraries.
-
-The focus is on understanding not only what a function does, but also its syntax, parameters, behavior, and practical application through code.
-
-Additional libraries and topics may be included as the repository develops.
-
----
-
-**Maintained by [Gadam Vishnu Yadav](https://github.com/Gadam-VishnuYadav)**
+This repository serves as a practical reference for learning NumPy and Pandas through hands-on examples and notebook-based explanations.
