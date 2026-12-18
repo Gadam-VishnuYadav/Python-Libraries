@@ -1,12 +1,12 @@
 # Python Libraries – NumPy & Pandas
 
-A collection of Jupyter notebooks covering **NumPy** and **Pandas**, with practical examples and explanations of essential functions and operations.
+A practical collection of Jupyter notebooks covering NumPy and Pandas, with clear explanations, function parameters, syntax, and hands-on examples.
 
 ## NumPy
 
 Explore numerical computing and array operations using NumPy.
 
-**Topics Covered:**
+**Topics Covered**
 - Array creation and initialization
 - Array attributes and data types
 - Indexing and slicing
@@ -20,20 +20,25 @@ Explore numerical computing and array operations using NumPy.
 
 ## Pandas
 
-Learn data manipulation and analysis using Pandas Series and DataFrames.
+Learn data manipulation, cleaning, transformation, and data handling using Pandas Series and DataFrames.
 
-**Topics Covered:**
-- Series and DataFrame creation
-- Data inspection and exploration
-- Selection and indexing
-- Filtering and sorting
-- Adding, modifying, and removing data
-- Handling missing values and duplicates
-- GroupBy and aggregation
-- Merging, joining, and concatenation
-- Data type conversion
-- String operations
-- Date and time operations
+**Topics Covered**
+
+1. Importing Pandas
+2. Series and DataFrame creation
+3. Data selection using `loc` and `iloc`
+4. Data retrieval functions
+5. DataFrame inspection and description
+6. Aggregation and GroupBy operations
+7. Statistical functions
+8. Handling missing values and duplicates
+9. Modifying and transforming values
+10. Dropping and combining DataFrames
+11. Sorting and filtering
+12. Data type conversion
+13. String operations
+14. Date and time operations
+15. Importing and exporting data
 
 ## Technologies
 
@@ -41,30 +46,30 @@ Learn data manipulation and analysis using Pandas Series and DataFrames.
 |---|---|
 | Python | Programming language |
 | NumPy | Numerical computing |
-| Pandas | Data manipulation |
-| Jupyter Notebook | Interactive learning |
+| Pandas | Data manipulation and analysis |
+| Jupyter Notebook | Interactive development |
 
 ## Getting Started
 
-Clone the repository:
+**Clone the repository**
 
 ```bash
 git clone https://github.com/Gadam-VishnuYadav/Python-Libraries.git
 ```
 
-Navigate to the project:
+**Navigate to the project directory**
 
 ```bash
 cd Python-Libraries
 ```
 
-Install dependencies:
+**Install dependencies**
 
 ```bash
 pip install -r requirements.txt
 ```
 
-Launch Jupyter Notebook:
+**Launch Jupyter Notebook**
 
 ```bash
 jupyter notebook
@@ -87,4 +92,4 @@ Python-Libraries/
 
 ## Purpose
 
-This repository serves as a practical reference for learning NumPy and Pandas through hands-on examples and notebook-based explanations.
+This repository provides a structured, practical reference for understanding NumPy and Pandas through explanations, function parameters, and hands-on Python examples.
